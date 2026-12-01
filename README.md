@@ -16,10 +16,10 @@ The data is **not** included in this repository. To run the notebook:
 ## How to run
 
 Requirements: Python 3, Jupyter, pandas, openpyxl (to read the Excel file),
-numpy, matplotlib, seaborn, plotly and ipywidgets.
+numpy, matplotlib, seaborn and ipywidgets.
 
 ```bash
-pip install pandas openpyxl numpy matplotlib seaborn plotly ipywidgets jupyter
+pip install pandas openpyxl numpy matplotlib seaborn ipywidgets jupyter
 jupyter notebook
 ```
 
